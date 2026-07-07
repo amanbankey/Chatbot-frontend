@@ -611,24 +611,7 @@ export default function CargoMateChat() {
           </div>
 
           <nav className="flex-1 overflow-y-auto p-3 space-y-1 light-scrollbar">
-            {navItems.map((item) => (
-              <button
-                key={item.label}
-                className={`w-full flex items-center gap-3 px-3 py-2.5 rounded-lg text-sm transition ${
-                  item.active
-                    ? "bg-blue-50 text-blue-700 font-medium"
-                    : "text-gray-600 hover:bg-gray-50"
-                }`}
-              >
-                <item.icon size={17} />
-                <span className="flex-1 text-left">{item.label}</span>
-                {item.badge && (
-                  <span className="text-[10px] bg-blue-600 text-white px-1.5 py-0.5 rounded-full">
-                    {item.badge}
-                  </span>
-                )}
-              </button>
-            ))}
+           
 
             <div className="pt-3 mt-2 border-t border-gray-100">
               <p className="px-3 pb-1 text-xs font-semibold text-gray-400 uppercase tracking-wide">
